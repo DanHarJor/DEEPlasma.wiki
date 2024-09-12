@@ -2,7 +2,10 @@
 
 - Generate a surrogate model for Linear GENE Flux tube simulations
   - Regress the instability Growth rate, frequency and diffusivities
-    - Use these to identify the instability modes with the fingerprints method 
+    - Use these to identify the instability modes with the fingerprints method
+    - Explore active learning methods to reduce the amount of data needed to achieve the same regression accuracy
+    - Physics Informed ML
+      - Use a computed dispersion relation for each instability to constrain the learning of the model  
   - Classify:
     - define a stability criteria; how long do we run for with nothing before we classify the run as stable? 
     - the stable vs non-stable parameter region
@@ -16,3 +19,6 @@
     - Numerical Instabilities
       - Check by eye a small subset of samples for numerical instabilities with the ballooning angle plots
       - Make a reliable numerical instability detector to ensure no numerical instabilities are present in the training data
+  - Link the surrogate to experimental data
+- Experimentally Validate the surrogate model
+- Generate a Spherical Tokamak version of the surrogate model (Anna Niemelä)
