@@ -21,4 +21,5 @@
       - Make a reliable numerical instability detector to ensure no numerical instabilities are present in the training data
   - Link the surrogate to experimental data
 - Experimentally Validate the surrogate model
+- Large scale instability analysis on the order of an entire experimental campaign.
 - Generate a Spherical Tokamak version of the surrogate model (Anna Niemelä)
