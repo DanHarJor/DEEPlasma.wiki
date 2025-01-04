@@ -18,11 +18,7 @@ Once a set of independent parameters are selected and their ranges determined th
 An alternative to this is active pool sampling. This is where the experimentally relevant points are apart of a pool of data points that could be sampled and labelled in batches. To ensure no neighbouring points are selected the points with the most model uncertainty are selected for the next batch.  
 
 
-# Retired Ideas
-## Classification and Regression strategy:
-The hope was to use that the growthrate and mixing length is smooth within each instability and so by identifying the instability domain boundaries we can determine the smooth regions and only sample a few points per region. The final model would be a combination of a instability classifier and a regressor. 
 
-This method does not seem viable because the mode transitions across the input space happen at a finer resolution than what is believed necessary for a quasi linear model and so collecting enough data to find the smoothness regions would require too much data and is likely overkill for the problem.
 
 # Pages/Sections to Be Made in WIKI 
  - Input Parameter Space
@@ -43,8 +39,6 @@ This method does not seem viable because the mode transitions across the input s
    - MLP, Classifier and Regressor
 
 
-
-
 ## Neural Operator
 GENE initial value solver evolves the distribution function in time and observes the instabilities as they grow to determine the instability characteristics (growth-rate, diffusivity etc). A neural operator would be trained to evolve the distribution function and this evolution would be passed to GENE to determine the instability characteristics. Ulises is working on Fourier neural operators for another model and might be able to work on something similar for GENE. GENE saves the distribution function and its resolutions within the checkpoint files. How easy it will be to interpret these files is another question. I need to check with Tobias about asking GENE to be able to take a series of distribution functions as input. If we can recreate the GENE checkpoint files I don't foresee this being much of an issue.
 
@@ -52,3 +46,9 @@ This would be able to provide all of GENE's outputs and not only the few that we
  
 # Pedestal Saturation Rule
 It is not expected that fitting to linear runs will be sufficient and experimental data utilisation will be needed to fit a quasi-linear saturation rule that can capture the non-linear physics within the pedestal.
+
+# Retired Ideas
+## Classification and Regression strategy:
+The hope was to use that the growthrate and mixing length is smooth within each instability and so by identifying the instability domain boundaries we can determine the smooth regions and only sample a few points per region. The final model would be a combination of a instability classifier and a regressor. 
+
+This method does not seem viable because the mode transitions across the input space happen at a finer resolution than what is believed necessary for a quasi linear model and so collecting enough data to find the smoothness regions would require too much data and is likely overkill for the problem.
